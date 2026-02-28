@@ -1,7 +1,7 @@
 require('dotenv').config()
 const mongoose = require('mongoose');
 
-let ConnectionString = "mongodb+srv://api_db_user:zl7jQB76rfiNLXUr@cluster002.mamnjrw.mongodb.net/products?appName=Cluster002"
+let ConnectionString = "mongodb+srv://nimratt415:nimrat06@midterm.9qpcb5b.mongodb.net/carstore?retryWrites=true&w=majority"
 
 const clientOptions = { serverApi: { version: '1', strict: true, deprecationErrors: true } };
 
